@@ -66,13 +66,21 @@ Bug_bounty_Thinks/
 | Name | Type | Description | Language |
 |------|------|-------------|----------|
 | `recon.py` | Tool | Passive + active subdomain pipeline | Python |
-| `xss_hunter.sh` | Tool | XSS parameter scanner one-liner | Bash |
+| `tools/fuzzing/xss_hunter.sh` | Tool | XSS parameter scanner with payload-based reflection checks | Bash |
 | `api_fuzz.py` | Tool | REST API endpoint fuzzer | Python |
 | `sqli_check.py` | Tool | Basic SQLi detection helper | Python |
 | `web_labs/` | Labs | XSS, SQLi, SSRF, IDOR challenges | - |
 | `api_labs/` | Labs | GraphQL introspection & auth bypass | - |
 
 > More tools and labs are added continuously.
+
+### Quick Tool Usage
+
+```bash
+chmod +x tools/fuzzing/xss_hunter.sh
+./tools/fuzzing/xss_hunter.sh -u "https://target.tld/search?q=test&lang=en" -v
+```
+
 
 ---
 
